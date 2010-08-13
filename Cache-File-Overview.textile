@@ -16,7 +16,7 @@ require 'rubygems'
 require 'yard'
 require 'yaml'
 
-YARD::Registry.load(YARD::Registry::DEFAULT_YARDOC_FILE)
+YARD::Registry.load_yardoc
 File.open('.yardoc.yaml', 'w') do |f|
   f.write YARD::Registry.all.to_yaml
 end
