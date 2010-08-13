@@ -49,8 +49,7 @@ lib/
 | | registry.rb               main registry class; keeps track of all code objects
                                 associated with the parsed Ruby
 | | serializers/*.rb          serialization layer; called after generation to save
-                              generated output to an arbitrary endpoint (filesystem,
-                                FTP, SQL)
+                                output to an arbitrary endpoint (filesystem, FTP, SQL)
 | | tags/*.rb                 implements parsing and handling of meta-data in
                                 documentation strings
 </pre>
