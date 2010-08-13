@@ -51,7 +51,7 @@ This will print something like:
 <pre>
 Found 651 keys.
 
->>> #P
+>>> '#P' - method
 #<yardoc method #P>
 'Shortcut for creating a YARD::CodeObjects::Proxy 
 via a path'
@@ -59,15 +59,14 @@ tags:
   #<YARD::Tags::Tag:0x1210f24>
   #<YARD::Tags::Tag:0x1210ed4>
 
->>> #log
+>>> '#log' - method
 #<yardoc method #log>
 
->>> File
+>>> 'File' - class
 #<yardoc class File>
 
->>> File::RELATIVE_PARENTDIR
+>>> 'File::RELATIVE_PARENTDIR' - constant
 #<yardoc constant File::RELATIVE_PARENTDIR>
-...
 </pre>
 
 However, recursion is really the best way to walk the Registry:
