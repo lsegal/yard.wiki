@@ -3,6 +3,7 @@ h3. Add your project to the list if you're using YARD.
 This is a _free plug zone_ (not to be confused with a plug free zone). Just make sure to order the list alphabetically (or some other fair manner); this is not a competition of who's got the best project. 
 
 * "Addressable":http://addressable.rubyforge.org/ - A better replacement for URI from Ruby's standard library
+* "Adhoc":http://adhoc.rubyforge.org/ - Service discovery and routing for DNS-SD (aka Bonjour), XMPP and AMQP.
 * "CRM114.rb":http://crm114.rubyforge.org/ - Ruby interface to the CRM114 Controllable Regex Mutilator.
 * "DataMapper":http://datamapper.org - An Object/Relational Mapper for Ruby
 * "Defender":http://github.com/dvyjones/defender - A Ruby wrapper for the Defensio spam filtering service
