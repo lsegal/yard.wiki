@@ -1,3 +1,6 @@
+YARD is quite configurable and extensible, but it does make certain assumptions, by default.
+This page attempts to document these, using a simplified example.
+
 Let's say that our project's source code is stored in the @foo@ directory.
 By default, @yardoc@ expects that:
 
