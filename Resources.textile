@@ -2,7 +2,7 @@ h3. Articles, Blogs, etc.
 
 <ul>
    <p><li>
-    connect nothing, f.cried - Posts Tagged 'YARD'
+    connect nothing, f.cried - Posts Tagged 'YARD'<br>
     "http://gnuu.org/tag/yard/":http://gnuu.org/tag/yard/
  <p><li>
     YARD - Code Metadata And Documentation Generation for Ruby<br>
