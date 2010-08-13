@@ -12,8 +12,9 @@ require 'rubygems'
 require 'yard'
 require 'yaml'
 
-# load() will accept a file name; also has some useful defaults.  For example, if no argument is given,
-# it looks for YARD::Registry::DEFAULT_YARDOC_FILE (eg, './.yardoc').  If that is missing, it creates it!
+# load() will accept a file name; also has some useful defaults.  For example,
+# if no argument is given, it looks for YARD::Registry::DEFAULT_YARDOC_FILE
+# (eg, './.yardoc').  If that file is missing, YARD creates one!
 
 YARD::Registry.load('.yardoc')
 
