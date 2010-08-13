@@ -6,6 +6,7 @@ By default, @yardoc@ expects that:
 * there will be a @lib@ directory in the @foo@ directory
 * the @lib@ directory will contain one or more @*.rb@ files
 * at least one of the @*.rb@ files will define a class or module
+* any methods to be documented will reside in a class or module
 
 That is, something like the following directory tree:
 
@@ -22,7 +23,7 @@ After @yardoc@ has been run, the directory tree will look something like:
 foo/                            project directory
 | .yardoc                       cached Registry information
 | doc/                          documentation
-| | A.html                      HTML for class A
+| | A.html                      HTML for class/module A
 | | all-methods.html            HTML index of methods 
 | | all-namespaces.html         HTML index of namespaces (eg, classes) 
 | | app.js                      JavaScript helper code
