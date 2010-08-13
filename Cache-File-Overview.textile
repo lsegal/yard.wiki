@@ -67,9 +67,10 @@ tags:
 
 >>> File::RELATIVE_PARENTDIR
 #<yardoc constant File::RELATIVE_PARENTDIR>
+...
 </pre>
 
-However, recursion is the best way to walk the Registry:
+However, recursion is really the best way to walk the Registry:
 
 <pre>
 require 'rubygems'
@@ -79,15 +80,15 @@ include YARD
 
 def traverse(node = Registry.root, indent = 0)
   # Print contents of node
-  if node == Registry.root
+  if (node == Registry.root)
     puts "root"
   else
-    if CodeObjects::MethodObject === node
+    if (CodeObjects::MethodObject === node)
       name = node.name(true) # get method name with prefix
     else
       name = node.name
     end
-    puts ("| " * (indent-1)) + "|-- " + name.to_s +
+    puts ('| ' * (indent-1)) + '|-- ' + name.to_s +
          " (#{node.type}; #{node.file}:#{node.line})"
   end
 
