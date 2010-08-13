@@ -16,6 +16,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "nanoc":http://nanoc.stoneship.org/ - Static web publishing tool
 * "OpenPGP.rb":http://openpgp.rubyforge.org/ - A pure-Ruby implementation of the OpenPGP Message Format (RFC 4880).
 * "PHP.rb":http://php.rubyforge.org/ - A Ruby-to-PHP code generator.
+* "Puppet":http://www.puppetlabs.com/ - The leading open source tool for data center automation. 
 * "Rack::Throttle":http://datagraph.rubyforge.org/rack-throttle/ - Rack middleware for rate-limiting incoming HTTP requests.
 * "RDF.rb":http://rdf.rubyforge.org/ - A pure-Ruby library for working with Resource Description Framework (RDF) data.
 * "RDFcache":http://rdfcache.rubyforge.org/ - A content-addressable storage system for RDF data.
