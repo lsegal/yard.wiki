@@ -13,6 +13,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Haml":http://haml-lang.com/ - HTML Abstraction Markup Language
 *  "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
+* "nanoc":http://nanoc.stoneship.org/ - Static web publishing tool
 * "OpenPGP.rb":http://openpgp.rubyforge.org/ - A pure-Ruby implementation of the OpenPGP Message Format (RFC 4880).
 * "PHP.rb":http://php.rubyforge.org/ - A Ruby-to-PHP code generator.
 * "RDF.rb":http://rdf.rubyforge.org/ - A pure-Ruby library for working with Resource Description Framework (RDF) data.
