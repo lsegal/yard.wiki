@@ -2,20 +2,20 @@ h3. External web pages
 
 <ul>
   <p><li>
-    "http://yard.soen.ca":http://yard.soen.ca
-
-  <p><li>
     "http://github.com/lsegal/yard/tree/master":http://github.com/lsegal/yard/tree/master
 
   <p><li>
-    YARD - Code Metadata And Documentation Generation for Ruby<br>
-    "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator
+    "http://rubyforge.org/projects/yard":http://rubyforge.org/projects/yard
+
+  <p><li>
+    "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator<br>
+    YARD - Code Metadata And Documentation Generation for Ruby
 
   <p><li>
     "http://yard.rubyforge.org/":http://yard.rubyforge.org/
 
   <p><li>
-    "http://rubyforge.org/projects/yard":http://rubyforge.org/projects/yard
+    "http://yard.soen.ca":http://yard.soen.ca
 </ul>
 
 h3. IRC Channel
