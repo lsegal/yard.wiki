@@ -1,6 +1,6 @@
 Welcome to the YARD wiki!
 The YARD acronym can be expanded in any of several ways
-(he ambiguity is semi purposeful):
+(the ambiguity is semi-purposeful):
 
 * Yay! A Ruby Documentation tool"
 * "Yarr! A Ruby Documentation tool (on Pirate day)
