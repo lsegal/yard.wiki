@@ -32,8 +32,8 @@ paths = YARD::Registry.paths.sort
 puts "Found #{paths.size} keys."
 
 paths.each_with_index do |path,ndx|
-  puts "\n>>> #{path}"
   obj = YARD::Registry.at(path)
+  puts "\n>>> '#{path}' - #{obj.type}"
   puts obj.inspect
   ds  = obj.docstring
   puts "'#{ds}'" if (ds != '')
@@ -79,12 +79,12 @@ require 'yard'
 include YARD
 
 def traverse(node = Registry.root, indent = 0)
-  # Print contents of node
+  # Print contents of node.
   if (node == Registry.root)
-    puts "root"
+    puts 'root'
   else
     if (CodeObjects::MethodObject === node)
-      name = node.name(true) # get method name with prefix
+      name = node.name(true) # Get method name, with prefix.
     else
       name = node.name
     end
@@ -92,7 +92,7 @@ def traverse(node = Registry.root, indent = 0)
          " (#{node.type}; #{node.file}:#{node.line})"
   end
 
-  # Traverse children if there are any
+  # Traverse children, if there are any.
   if node.respond_to?(:children)
     node.children.each {|child| traverse(child, indent + 1) }
   end
