@@ -5,7 +5,7 @@ Let's say that our project's source code is stored in the @foo@ directory.
 By default, @yardoc@ will expect that:
 
 * it will be run in the @foo@ directory
-* there will be a @README@ file in the @foo@ directory
+* there will be a file named (something like :) @README@ in the @foo@ directory
 * there will be a @lib@ directory in the @foo@ directory
 * the @lib@ directory will contain one or more @*.rb@ files
 * at least one of the @*.rb@ files will define a class or module
