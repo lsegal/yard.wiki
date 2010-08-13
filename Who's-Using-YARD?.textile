@@ -14,6 +14,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 *  "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "nanoc":http://nanoc.stoneship.org/ - Static web publishing tool
+* "Ohm":http://ohm.keyvalue.org/ - A Ruby mapper for Redis
 * "OpenPGP.rb":http://openpgp.rubyforge.org/ - A pure-Ruby implementation of the OpenPGP Message Format (RFC 4880).
 * "PHP.rb":http://php.rubyforge.org/ - A Ruby-to-PHP code generator.
 * "Puppet":http://www.puppetlabs.com/ - The leading open source tool for data center automation. 
