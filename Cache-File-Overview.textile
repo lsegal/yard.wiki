@@ -47,4 +47,22 @@ end
 This will print something like:
 
 <pre>
+Found 651 keys.
+
+>>> #P
+#<yardoc method #P>
+'Shortcut for creating a YARD::CodeObjects::Proxy 
+via a path'
+tags:
+  #<YARD::Tags::Tag:0x1210f24>
+  #<YARD::Tags::Tag:0x1210ed4>
+
+>>> #log
+#<yardoc method #log>
+
+>>> File
+#<yardoc class File>
+
+>>> File::RELATIVE_PARENTDIR
+#<yardoc constant File::RELATIVE_PARENTDIR>
 </pre>
