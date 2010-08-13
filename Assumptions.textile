@@ -2,7 +2,7 @@ YARD is quite configurable and extensible, but it does make certain assumptions,
 This page attempts to document these, using a simplified example.
 
 Let's say that our project's source code is stored in the @foo@ directory.
-By default, @yardoc@ expects that:
+By default, @yardoc@ will expect that:
 
 * it will be run in the @foo@ directory
 * there will be a @README@ file in the @foo@ directory
@@ -10,6 +10,7 @@ By default, @yardoc@ expects that:
 * the @lib@ directory will contain one or more @*.rb@ files
 * at least one of the @*.rb@ files will define a class or module
 * any methods to be documented will reside in a class or module
+* private and protected methods should not be documented
 
 That is, something like the following directory tree:
 
@@ -39,3 +40,23 @@ foo/                            project directory
 | | a.rb                        input Ruby file
 | README                        input README file
 </pre>
+
+h2. Configuration
+
+Here are some ways to configure @yardoc@ to get different behavior;
+run @yardoc --help@ for more information:
+
+h3. documenting public, private, and/or protected methods
+
+The @--private@ and @--protected@ options
+cause @yardoc@ to document the corresponding method types.
+The @--no-public@ option causes @yardoc@ <i>not</i>to document public methods.
+
+h3. output directory
+
+The option @--output-dir PATH@ can be used to specify an output directory
+other than the default (@./doc@).
+
+h3. README file
+
+The @--readme@ (@-r@) option allows an alternate README file to be specified.
