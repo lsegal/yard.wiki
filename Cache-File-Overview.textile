@@ -14,8 +14,8 @@ require 'yaml'
 
 # load() will accept a file name, but it also has some useful defaults.  For example,
 # if no argument is given, it looks for a YARD::Registry::DEFAULT_YARDOC_FILE
-# (eg, './.yardoc') file.  If that file is missing, YARD will parse the current directory, in
-# order to create one!
+# (eg, './.yardoc') file.  If that file is missing, YARD will parse the current directory,
+# in order to create one!
 
 YARD::Registry.load('.yardoc')
 
