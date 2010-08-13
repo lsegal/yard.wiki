@@ -1,0 +1,8 @@
+h3. Add your project to the list if you're using YARD.
+
+This is a _free plug zone_. Just make sure to either order the list alphabetically (or some other fair manner); this is not a competition of who's got the best project. 
+
+* "haml":http://haml.hamptoncatlin.com/
+* "mmmail":http://github.com/lsegal/mmmail
+* "tadpole":http://github.com/lsegal/tadpole
+* "YARD":http://github.com/lsegal/yard :)
