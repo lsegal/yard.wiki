@@ -14,7 +14,7 @@ templates/                            HTML and text templates
 yard.gemspec                          RubyGems specification
 </pre>
 
-The ''lib'' directory contains library code:
+The @lib@ directory contains library code:
 
 <pre>
 lib/
@@ -34,7 +34,7 @@ lib/
 | | tags/*.rb                         ?
 </pre>
 
-The ''spec'' directory contains test code:
+The @spec@ directory contains test code:
 
 <pre>
 spec/
@@ -50,7 +50,7 @@ spec/
 | tags/*_spec.rb                      ?
 </pre>
 
-The ''templates'' directory contains eRuby templates for HTML and text files:
+The @templates@ directory contains eRuby templates for HTML and text files:
 
 <pre>
 | {default,javadoc}/
