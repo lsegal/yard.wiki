@@ -9,4 +9,4 @@ The YARD acronym can be expanded in any of several ways
 
 Here are some possibly useful pages:
 
-* [[Resources]] - external web pages, IRC channel, etc
+* [[Resources]] - external web pages, IRC channel, etc.
