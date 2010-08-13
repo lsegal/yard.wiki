@@ -1,8 +1,11 @@
 <ul>
-  <li>"http://yard.soen.ca":http://yard.soen.ca
+  <p><li>
+    "http://yard.soen.ca":http://yard.soen.ca
 
-  <li>"http://github.com/lsegal/yard/tree/master":http://github.com/lsegal/yard/tree/master
+  <p><li>
+    "http://github.com/lsegal/yard/tree/master":http://github.com/lsegal/yard/tree/master
 
-  <li>YARD - Code Metadata And Documentation Generation for Ruby<br>
-      "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator
+  <p><li>
+    YARD - Code Metadata And Documentation Generation for Ruby<br>
+    "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator
 </ul>
