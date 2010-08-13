@@ -33,14 +33,32 @@ puts "Found #{paths.size} keys."
 
 paths.each_with_index do |path,ndx|
   obj = YARD::Registry.at(path)
-  puts "\n>>> '#{path}' - #{obj.type}"
-  puts obj.inspect
-  ds  = obj.docstring
-  puts "'#{ds}'" if (ds != '')
+  puts "\n>>> '#{path}'"
+  puts "> inspect:    #{obj.inspect}'"
+  puts "> dynamic:    #{obj.dynamic.inspect}"
+  puts "> file:       #{obj.file}"
+  puts "> line:       #{obj.line}"
+  puts "> name:       #{obj.name}"
+  puts "> namespace:  #{obj.namespace}"
+  puts "> signature:  |#{obj.signature}|"
+  puts "> type:       #{obj.type}"
+
+  doc  = obj.docstring
+  if (doc != '')
+    puts "> docstring:"
+    puts "'#{doc}'"
+  end
+
+  src  = obj.source
+  if (src and src != '')
+    puts "> source:"
+    puts "'#{src}'"
+  end
+
   tags = obj.tags
   if (tags.size > 0)
-    puts 'tags:'
-    tags.each {|tag| puts "  #{tag}" }
+    puts '> tags:'
+    tags.each {|tag| puts "#{tag}" }
   end
   break if (ndx > 2)
 end
@@ -51,22 +69,38 @@ This will print something like:
 <pre>
 Found 651 keys.
 
->>> '#P' - method
-#<yardoc method #P>
+>>> '#P'
+> inspect:    #<yardoc method #P>'
+> dynamic:    nil
+> file:       lib/yard/code_objects/proxy.rb
+> line:       172
+> name:       P
+> namespace:  root
+> signature:  |def P(namespace, name = nil)|
+> type:       method
+> docstring:
 'Shortcut for creating a YARD::CodeObjects::Proxy 
 via a path'
-tags:
-  #<YARD::Tags::Tag:0x1210f24>
-  #<YARD::Tags::Tag:0x1210ed4>
+> source:
+'def P(namespace, name = nil)
+  namespace, name = nil, namespace if name.nil?
+  YARD::Registry.resolve(namespace, name, true)
+end'
+> tags:
+#<YARD::Tags::Tag:0x12115dc>
+#<YARD::Tags::Tag:0x121158c>
 
->>> '#log' - method
-#<yardoc method #log>
-
->>> 'File' - class
-#<yardoc class File>
-
->>> 'File::RELATIVE_PARENTDIR' - constant
-#<yardoc constant File::RELATIVE_PARENTDIR>
+>>> '#log'
+> inspect:    #<yardoc method #log>'
+> dynamic:    nil
+> file:       lib/yard/logging.rb
+> line:       27
+> name:       log
+> namespace:  root
+> signature:  |def log|
+> type:       method
+> source:
+'def log; YARD.logger end'
 </pre>
 
 However, recursion is really the best way to walk the Registry.
