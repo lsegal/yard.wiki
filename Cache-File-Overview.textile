@@ -1,7 +1,23 @@
-The YARD cache file, @.yardoc@, is basically just a marshalled version of the Registry class.
-It can also be loaded by follow-on programs (eg, documentation generators).
-
 The Registry class is a simple, flat-namespace hash where:
 
 * each key is the name (eg, @object.path@ of a code object
 * each value is a code object
+
+The YARD cache file, @.yardoc@, is basically just a marshalled version
+of the Registry class.
+It can be loaded by follow-on programs (eg, documentation generators), as:
+
+<pre>
+#!/usr/bin/env ruby
+#
+# loadump - load and dump .yardoc file.
+
+require 'rubygems'
+require 'yard'
+require 'yaml'
+
+YARD::Registry.load
+File.open("data.yaml", "w") do |f|
+  f.write YARD::Registry.all.to_yaml
+end
+</pre>
