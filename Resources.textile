@@ -13,6 +13,9 @@ h3. External web pages
 
   <p><li>
     "http://yard.rubyforge.org/":http://yard.rubyforge.org/
+
+  <p><li>
+    "http://rubyforge.org/projects/yard":http://rubyforge.org/projects/yard
 </ul>
 
 h3. IRC Channel
