@@ -60,11 +60,11 @@ paths.each_with_index do |path,ndx|
     puts '> tags:'
     tags.each {|tag| puts "#{tag}" }
   end
-  break if (ndx > 2)
+  break if (ndx == 1)
 end
 </pre>
 
-This will print something like:
+This will dump the Registry as YAML, then print something like:
 
 <pre>
 Found 651 keys.
