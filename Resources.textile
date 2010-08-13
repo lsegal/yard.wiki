@@ -1,3 +1,7 @@
+h1. Resources
+
+h2. External web pages
+
 <ul>
   <p><li>
     "http://yard.soen.ca":http://yard.soen.ca
@@ -8,4 +12,11 @@
   <p><li>
     YARD - Code Metadata And Documentation Generation for Ruby<br>
     "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator
+
+  <p><li>
+    "http://yard.rubyforge.org/":http://yard.rubyforge.org/
 </ul>
+
+h3. IRC Channel
+
+* ''yard'' on ''irc.freenode.net''
