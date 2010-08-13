@@ -1,6 +1,6 @@
 h3. Add your project to the list if you're using YARD.
 
-This is a _free plug zone_. Just make sure to either order the list alphabetically (or some other fair manner); this is not a competition of who's got the best project. 
+This is a _free plug zone_ (not to be confused with a plug free zone). Just make sure to order the list alphabetically (or some other fair manner); this is not a competition of who's got the best project. 
 
 * "haml":http://haml.hamptoncatlin.com/ - HTML Abstraction Markup Language
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
