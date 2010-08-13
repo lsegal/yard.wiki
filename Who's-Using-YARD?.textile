@@ -7,5 +7,6 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "haml":http://haml.hamptoncatlin.com/ - HTML Abstraction Markup Language
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "tadpole":http://github.com/lsegal/tadpole - A Small but Extensible Templating Engine
+* "DataMapper":http://datamapper.rubyforge.org/dm-core - An Object/Relational Mapper for Ruby
 * "rdoc.info":http://rdoc.info - Generates and hosts online Ruby library documentation
 * "YARD":http://github.com/lsegal/yard :-)
