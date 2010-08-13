@@ -10,27 +10,28 @@ By default, @yardoc@ expects that:
 That is, something like the following directory tree:
 
 <pre>
-foo/
-| lib/
-| | a.rb
-| README
+foo/                            project directory
+| lib/                          input Ruby file(s)
+| | a.rb                        input Ruby file
+| README                        input README file
 </pre>
 
 After @yardoc@ has been run, the directory tree will look something like:
 
 <pre>
-foo/
-| .yardoc
-| doc/
-| | A.html
-| | all-methods.html
-| | all-namespaces.html
-| | app.js
-| | index.html
-| | jquery.js
-| | readme.html
-| | style.css
-| | syntax_highlight.css| lib/
-| | a.rb
-| README
+foo/                            project directory
+| .yardoc                       cached Registry information
+| doc/                          documentation
+| | A.html                      HTML for class A
+| | all-methods.html            HTML index of methods 
+| | all-namespaces.html         HTML index of namespaces (eg, classes) 
+| | app.js                      JavaScript helper code
+| | index.html                  HTML "wrapper" for page
+| | jquery.js                   jQuery library
+| | readme.html                 HTML version of README text
+| | style.css                   CSS (generic)
+| | syntax_highlight.css        CSS for syntax highlighting of source code
+| lib/                          input Ruby file(s)
+| | a.rb                        input Ruby file
+| README                        input README file
 </pre>
