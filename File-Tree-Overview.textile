@@ -18,10 +18,12 @@ The @bin@ directory contains commands:
 
 <pre>
 bin/
-| view_generator              ?
-| yard-graph                  ?
-| yardoc                      ?
-| yri                         ?
+| view_generator              debugging program that shows what the generators are
+                                doing, should be merged into yardoc or something
+| yard-graph                  generates a UML-like class diagram using GraphViz
+                                (requires `dot`)
+| yardoc                      main executable
+| yri                         ri, powered by YARD
 </pre>
 
 The @lib@ directory contains library code:
@@ -31,25 +33,24 @@ lib/
 | yard/
 | | autoload.rb               autoload declarations
 | | cli/*.rb                  command-line interpreter (eg, options)
-| | code_objects/*.rb         domain model repr. of Ruby language components
-                                (class, module, method, ...)
+| | code_objects/*.rb         domain model repr. of Ruby language components (class,
+                                module, method, ...)
 | | core_ext/*.rb             helpful extensions to Ruby core classes
-| | docstring.rb              represents the documentation string and meta
-                                tags for a code object
-| | generators/**/*.rb        handlers for the generation layer
-                                (output to HTML/text/etc.)
-| | handlers/**/*.rb          handlers to parse Ruby statements into code
-                                objects.  Developers looking to handle custom
-                                DSL-like Ruby constructs should implement one
-                                of these.
+| | docstring.rb              represents the documentation string and meta tags for
+                                a code object
+| | generators/**/*.rb        handlers for the generation layer (output to
+                                HTML/text/etc.)
+| | handlers/**/*.rb          handlers to parse Ruby statements into code objects.
+                                Developers looking to handle custom DSL-like Ruby
+                                constructs should implement one of these.
 | | logging.rb                general logging class
 | | parser/*.rb               parses Ruby code into a set of statement objects
 | | rake/*.rb                 various rake task helpers
-| | registry.rb               main registry class; keeps track of all code
-                                objects associated with the parsed Ruby
-| | serializers/*.rb          serialization layer called after generation to
-                              save generated output to an arbitrary endpoint
-                                (filesystem, FTP, SQL)
+| | registry.rb               main registry class; keeps track of all code objects
+                                associated with the parsed Ruby
+| | serializers/*.rb          serialization layer called after generation to save
+                              generated output to an arbitrary endpoint (filesystem,
+                                FTP, SQL)
 | | tags/*.rb                 implements parsing and handling of meta-data in
                                 documentation strings
 </pre>
@@ -58,16 +59,16 @@ The @spec@ directory contains test code:
 
 <pre>
 spec/
-| code_objects/**/*.rb        ?
-| core_ext/*.rb               ?
-| docstring_spec.rb           ?
-| generators/**/*.rb          ?
-| handlers/**/*.{rb,rb.txt}   ?
-| parser/**/*.{rb,rb.txt}     ?
-| registry_spec.rb            ?
-| serializers/*.rb            ?
-| spec_helper.rb              ?
-| tags/*_spec.rb              ?
+| code_objects/**/*.rb        test .../lib/yard/code_objects/...
+| core_ext/*.rb               test .../lib/yard/core_ext/...
+| docstring_spec.rb           test .../lib/yard/docstring.rb
+| generators/**/*.rb          test .../lib/yard/generators/...
+| handlers/**/*.{rb,rb.txt}   test .../lib/yard/handlers/...
+| parser/**/*.{rb,rb.txt}     test .../lib/yard/parser/...
+| registry_spec.rb            test .../lib/yard/registry.rb
+| serializers/*.rb            test .../lib/yard/serializers/...
+| spec_helper.rb              general-purpose spec helper code
+| tags/*_spec.rb              test .../lib/yard/tags/...
 </pre>
 
 The @templates@ directory contains default and JavaDoc-style
