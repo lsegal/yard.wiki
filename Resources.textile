@@ -25,11 +25,11 @@ h3. External web pages
   <p><li>Loren Segal
     <ul>
       <p><li>
-        YARD API<br>
-        "http://kthx.net/yard-example/":http://kthx.net/yard-example/
-      <p><li>
         Where is YARD?<br>
         "http://yard.soen.ca":http://yard.soen.ca
+      <p><li>
+        YARD API<br>
+        "http://kthx.net/yard-example/":http://kthx.net/yard-example/
     </ul>
 
   <p><li>RubyForge
