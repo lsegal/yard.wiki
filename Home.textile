@@ -1,1 +1,3 @@
-Welcome to the yard wiki!
+Welcome to the YARD wiki!
+
+* [[Resources]]
