@@ -1,0 +1,36 @@
+Let's assume that our project's source code is stored in the @foo@ directory.
+By default, @yardoc@ expects that:
+
+* it will be run in the @foo@ directory
+* there will be a @README@ file in the @foo@ directory
+* there will be a @lib@ directory in the @foo@ directory
+* the @lib@ directory will contain one or more @*.rb@ files
+* at least one of the @*.rb@ files will define a class or module
+
+That is, something like the following directory tree:
+
+<pre>
+foo/
+| lib/
+| | a.rb
+| README
+</pre>
+
+After @yardoc@ has been run, the directory tree will look something like:
+
+<pre>
+foo/
+| .yardoc
+| doc/
+| | A.html
+| | all-methods.html
+| | all-namespaces.html
+| | app.js
+| | index.html
+| | jquery.js
+| | readme.html
+| | style.css
+| | syntax_highlight.css| lib/
+| | a.rb
+| README
+</pre>
