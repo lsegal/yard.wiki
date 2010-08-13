@@ -66,3 +66,47 @@ tags:
 >>> File::RELATIVE_PARENTDIR
 #<yardoc constant File::RELATIVE_PARENTDIR>
 </pre>
+
+However, recursion is the best way to walk the Registry:
+
+<pre>
+require 'rubygems'
+require 'yard'
+
+include YARD
+
+def traverse(node = Registry.root, indent = 0)
+  # Print contents of node
+  if node == Registry.root
+    puts "root"
+  else
+    if CodeObjects::MethodObject === node
+      name = node.name(true) # get method name with prefix
+    else
+      name = node.name
+    end
+    puts ("| " * (indent-1)) + "|-- " + name.to_s +
+         " (#{node.type}; #{node.file}:#{node.line})"
+  end
+
+  # Traverse children if there are any
+  if node.respond_to?(:children)
+    node.children.each {|child| traverse(child, indent + 1) }
+  end
+end
+
+Registry.load
+traverse
+</pre>
+
+This will produce an indented tree of the form:
+
+<pre>
+root
+|-- YARD (module; lib/yard/autoload.rb:1)
+| |-- CLI (module; lib/yard/autoload.rb:2)
+| | |-- YardGraph (class; lib/yard/cli/yard_graph.rb:5)
+| | | |-- #options (method; lib/yard/cli/yard_graph.rb:6)
+| | | |-- #visibilities (method; lib/yard/cli/yard_graph.rb:6)
+...
+</pre>
