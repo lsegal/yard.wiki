@@ -1,5 +1,7 @@
-The YARD cache file (@.yardoc@) is basically a marshalled version
-of the Registry class (ie, a simple, flat-namespace hash where:
+The YARD cache file, @.yardoc@, is basically just a marshalled version of the Registry class.
+It can be loaded by 
+
+The Registry class is a simple, flat-namespace hash where:
 
 * key is the code object name (object.path)
 * value is the object itself
