@@ -1,6 +1,6 @@
 The Registry class is a simple, flat-namespace hash where:
 
-* each key is the name (eg, @object.path@ of a code object
+* each key is the name (eg, @object.path@) of a code object
 * each value is a code object
 
 The YARD cache file, @.yardoc@, is basically just a marshalled version
@@ -12,16 +12,18 @@ require 'rubygems'
 require 'yard'
 require 'yaml'
 
-# load() will accept a file name; also has some useful defaults.  For example,
-# if no argument is given, it looks for YARD::Registry::DEFAULT_YARDOC_FILE
-# (eg, './.yardoc').  If that file is missing, YARD creates one!
+# load() will accept a file name, but it also has some useful defaults.  For example,
+# if no argument is given, it looks for a YARD::Registry::DEFAULT_YARDOC_FILE
+# (eg, './.yardoc') file.  If that file is missing, YARD will parse the current directory, in
+# order to create one!
 
 YARD::Registry.load('.yardoc')
 
-# Try dumping to YAML. (This isn't going to be pretty.)
+# Dump the Registry as YAML. (This isn't going to be pretty.)
 
 File.open('.yardoc.yaml', 'w') do |f|
   f.write YARD::Registry.all.to_yaml
+  f.write YARD::Registry.instance.to_yaml # preserve keys
 end
 
 # Get a sorted list of paths (ie, keys) and print out a few:
