@@ -1,4 +1,4 @@
-Let's assume that our project's source code is stored in the @foo@ directory.
+Let's say that our project's source code is stored in the @foo@ directory.
 By default, @yardoc@ expects that:
 
 * it will be run in the @foo@ directory
