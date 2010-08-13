@@ -24,5 +24,15 @@ File.open('.yardoc.yaml', 'w') do |f|
   f.write YARD::Registry.all.to_yaml
 end
 
+# Get a sorted list of paths (ie, keys) and print out a few:
+
+paths = YARD::Registry.paths.sort
+puts "Found #{paths.size} keys."
+
+paths.each_with_index do |path,ndx|
+  puts "\n>>> #{path}"
+  puts YARD::Registry.at(path).inspect
+  break if (ndx > 2)
+end
 
 </pre>
