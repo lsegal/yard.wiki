@@ -17,7 +17,7 @@ Here's an example that uses multiple @param tags, with an increasing number of o
     # @param name
     # @param [Symbol] type 
     # @param [Array<String>] accounts a list of accounts to include
-    # @param [Optional Number] num_rows the number of rows
+    # @param [Number] num_rows the number of rows
     def create_report(name, type, accounts, num_rows=100)
       # do something
     end
