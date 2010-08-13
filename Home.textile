@@ -9,6 +9,8 @@ The YARD acronym can be expanded in any of several ways
 
 Here are some possibly useful pages:
 
-* [[File Tree Overview]]
+* [[Cache File Overview]] - overview of @.yardoc@ contents
+
+* [[File Tree Overview]] - overview of the YARD file tree
 
 * [[Resources]] - external web pages, IRC channel, etc.
