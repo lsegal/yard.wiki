@@ -31,7 +31,20 @@ puts "Found #{paths.size} keys."
 
 paths.each_with_index do |path,ndx|
   puts "\n>>> #{path}"
-  puts YARD::Registry.at(path).inspect
+  obj = YARD::Registry.at(path)
+  puts obj.inspect
+  ds  = obj.docstring
+  puts "'#{ds}'" if (ds != '')
+  tags = obj.tags
+  if (tags.size > 0)
+    puts 'tags:'
+    tags.each {|tag| puts "  #{tag}" }
+  end
   break if (ndx > 2)
 end
+</pre>
+
+This will print something like:
+
+<pre>
 </pre>
