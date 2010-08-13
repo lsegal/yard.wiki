@@ -1,0 +1,3 @@
+* http://yard.soen.ca
+
+* http://github.com/lsegal/yard/tree/master
