@@ -10,4 +10,5 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "rdoc.info":http://rdoc.info - Generates and hosts online Ruby library documentation
 * "tadpole":http://github.com/lsegal/tadpole - A Small but Extensible Templating Engine
+* "thoughtbot":http://giantrobots.thoughtbot.com/2009/6/4/documentation-demolition-derby - a consultancy that maintains Paperclip, Shoulda, Factory Girl, and other projects on YARD
 * "YARD":http://github.com/lsegal/yard :-)
