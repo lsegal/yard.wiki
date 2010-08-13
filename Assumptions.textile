@@ -50,7 +50,7 @@ h3. documenting public, private, and/or protected methods
 
 The @--private@ and @--protected@ options
 cause @yardoc@ to document the corresponding method types.
-The @--no-public@ option causes @yardoc@ <i>not</i>to document public methods.
+The @--no-public@ option causes @yardoc@ <i>not</i> to document public methods.
 
 h3. output directory
 
