@@ -23,7 +23,7 @@ YARD::Registry.load('.yardoc')
 
 File.open('.yardoc.yaml', 'w') do |f|
   f.write YARD::Registry.all.to_yaml
-  f.write YARD::Registry.instance.to_yaml # preserve keys
+# f.write YARD::Registry.instance.to_yaml # preserve keys
 end
 
 # Get a sorted list of paths (ie, keys) and print out a few:
