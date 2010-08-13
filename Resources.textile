@@ -1,4 +1,4 @@
-h2. External web pages
+h3. External web pages
 
 <ul>
   <p><li>
@@ -15,6 +15,6 @@ h2. External web pages
     "http://yard.rubyforge.org/":http://yard.rubyforge.org/
 </ul>
 
-h2. IRC Channel
+h3. IRC Channel
 
 * ''yard'' on ''irc.freenode.net''
