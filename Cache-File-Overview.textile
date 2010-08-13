@@ -69,7 +69,11 @@ tags:
 #<yardoc constant File::RELATIVE_PARENTDIR>
 </pre>
 
-However, recursion is really the best way to walk the Registry:
+However, recursion is really the best way to walk the Registry.
+Modules and classes are children of @NamespaceObject@,
+which defines a tree-like structure, supported by @parent@ and @children@ methods.
+If you want to traverse the object space parsed out by YARD,
+you can get @Registry.root@ (the root namespace) and traverse @#children@ recursively:
 
 <pre>
 require 'rubygems'
