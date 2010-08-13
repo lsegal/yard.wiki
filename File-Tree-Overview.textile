@@ -31,10 +31,13 @@ lib/
 | yard/
 | | autoload.rb                       autoload declarations
 | | cli/*.rb                          command-line interpreter (eg, options)
-| | code_objects/*.rb                 domain model representation of Ruby language components (class, module, method, ...)
+| | code_objects/*.rb                 domain model repr. of Ruby language
+                                        components (class, module, method, ...)
 | | core_ext/*.rb                     helpful extensions to Ruby core classes
-| | docstring.rb                      represents the documentation string and meta tags for a code object
-| | generators/**/*.rb                handlers for the generation layer (output to HTML/text/etc.)
+| | docstring.rb                      represents the documentation string and
+                                        meta tags for a code object
+| | generators/**/*.rb                handlers for the generation layer
+                                        (output to HTML/text/etc.)
 | | handlers/**/*.rb                  ?
 | | logging.rb                        ?
 | | parser/*.rb                       ?
