@@ -32,6 +32,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Spira":http://spira.rubyforge.org - A linked data ORM for RDF.rb
 * "tadpole":http://github.com/lsegal/tadpole - A Small but Extensible Templating Engine
 * "thoughtbot":http://giantrobots.thoughtbot.com/2009/6/4/documentation-demolition-derby - a consultancy that maintains Paperclip, Shoulda, Factory Girl, and other projects on YARD
+* "Tor.rb":http://cypherpunk.rubyforge.org/tor/ -  A pure-Ruby library for interacting with the Tor anonymity network.
 * "Trinity":http://trinity.datagraph.org/ - A minimalistic web framework for publishing Linked Data.
 * "Trith":http://trith.rubyforge.org/ - An experimental concatenative programming language.
 * "vanity":http://vanity.labnotes.org - Experiment Driven Development for Rails
