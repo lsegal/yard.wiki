@@ -1,21 +1,27 @@
+h3. Articles, Blogs, etc.
+
+<ul>
+  <p><li>
+    "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator<br>
+    YARD - Code Metadata And Documentation Generation for Ruby
+</ul>
+
 h3. External web pages
 
 <ul>
   <p><li>
+    "http://yard.soen.ca":http://yard.soen.ca
+ <p><li>
+    GitHub<br>
     "http://github.com/lsegal/yard/tree/master":http://github.com/lsegal/yard/tree/master
 
-  <p><li>
-    "http://rubyforge.org/projects/yard":http://rubyforge.org/projects/yard
-
-  <p><li>
-    "http://www.infoq.com/news/2008/07/yard-documentation-generator":http://www.infoq.com/news/2008/07/yard-documentation-generator<br>
-    YARD - Code Metadata And Documentation Generation for Ruby
-
-  <p><li>
-    "http://yard.rubyforge.org/":http://yard.rubyforge.org/
-
-  <p><li>
-    "http://yard.soen.ca":http://yard.soen.ca
+  <p><li>RubyForge
+    <ul>
+      <p><li>
+        "http://rubyforge.org/projects/yard":http://rubyforge.org/projects/yard
+      <p><li>
+        "http://yard.rubyforge.org/":http://yard.rubyforge.org/
+    </ul>
 </ul>
 
 h3. IRC Channel
