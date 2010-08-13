@@ -8,16 +8,20 @@ of the Registry class.
 It can be loaded by follow-on programs (eg, documentation generators), as:
 
 <pre>
-#!/usr/bin/env ruby
-#
-# loadump - load and dump .yardoc file.
-
 require 'rubygems'
 require 'yard'
 require 'yaml'
 
+# load() will accept a file name; also has some useful defaults.  For example, if no argument is given,
+# it looks for YARD::Registry::DEFAULT_YARDOC_FILE (eg, './.yardoc').  If that is missing, it creates it!
+
 YARD::Registry.load('.yardoc')
+
+# Try dumping to YAML. (This isn't going to be pretty.)
+
 File.open('.yardoc.yaml', 'w') do |f|
   f.write YARD::Registry.all.to_yaml
 end
+
+
 </pre>
