@@ -1,0 +1,25 @@
+h1. @param
+
+The param tag is used once per method parameter in a method comment. It can optionally include type information and a description, but must include the parameter name.
+From "Getting Started":http://yard.soen.ca/getting_started.html#using 
+<pre>
+<code>
+@param [optional, types, ...] argname description
+</code>
+</pre>
+
+Here's an example that uses multiple @param tags, with an increasing number of options
+
+<pre>
+<code>
+    # Create a report
+    #
+    # @param name
+    # @param [Symbol] type 
+    # @param [Array<String>] accounts a list of accounts to include
+    # @param [Optional Number] num_rows the number of rows
+    def create_report(name, type, accounts, num_rows=100)
+      # do something
+    end
+</code>
+</pre>
