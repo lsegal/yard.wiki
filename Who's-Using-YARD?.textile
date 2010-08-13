@@ -21,5 +21,6 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Spidr":http://spidr.rubyforge.org - A versatile Ruby web spidering library that can spider a site, multiple domains, certain links or infinitely.
 * "tadpole":http://github.com/lsegal/tadpole - A Small but Extensible Templating Engine
 * "thoughtbot":http://giantrobots.thoughtbot.com/2009/6/4/documentation-demolition-derby - a consultancy that maintains Paperclip, Shoulda, Factory Girl, and other projects on YARD
+* "Trinity":http://trinity.datagraph.org/ - A minimalistic web framework for publishing Linked Data.
 * "vanity":http://vanity.labnotes.org - Experiment Driven Development for Rails
 * "YARD":http://github.com/lsegal/yard :-)
