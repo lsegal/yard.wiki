@@ -34,5 +34,4 @@ paths.each_with_index do |path,ndx|
   puts YARD::Registry.at(path).inspect
   break if (ndx > 2)
 end
-
 </pre>
