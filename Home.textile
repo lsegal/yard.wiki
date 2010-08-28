@@ -15,4 +15,4 @@ Here are some possibly useful pages:
 
 * [[File Tree Overview]] - overview of the YARD file tree
 
-* [[Who's Using YARD?]] - a list of projects and organizations making use of YARD
+* [[Who's-Using-YARD?]] - a list of projects and organizations making use of YARD
