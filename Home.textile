@@ -14,7 +14,3 @@ Here are some possibly useful pages:
 * [[Cache File Overview]] - overview of @.yardoc@ contents
 
 * [[File Tree Overview]] - overview of the YARD file tree
-
-* [[Resources]] - external web pages, IRC channel, etc.
-
-* [[Who's Using Yard?]] - list of projects using YARD
