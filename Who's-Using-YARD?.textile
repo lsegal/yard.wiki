@@ -26,7 +26,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "RDFcache":http://rdfcache.rubyforge.org/ - A content-addressable storage system for RDF data.
 * "RDFgrid":http://rdfgrid.rubyforge.org/ - A framework for map/reduce-based batch-processing of RDF data with Hadoop.
 * "rdoc.info":http://rdoc.info - Generates and hosts online Ruby library documentation
-* "Ronin":http://ronin.rubyforge.org - A Ruby platform for exploit development and security research.
+* "Ronin":http://ronin-ruby.github.com - A Ruby platform for exploit development and security research.
 * "Rubikon":http://koraktor.github.com/rubikon - A simple to use, yet powerful Ruby framework for building console-based applications.
 *  "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
 * "sphinx":http://github.com/kpumuk/sphinx - An easy interface to Sphinx standalone full-text search engine.
