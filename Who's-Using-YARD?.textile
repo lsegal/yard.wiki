@@ -30,7 +30,8 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "rdoc.info":http://rdoc.info - Generates and hosts online Ruby library documentation
 * "Ronin":http://ronin-ruby.github.com - A Ruby platform for exploit development and security research.
 * "Rubikon":http://koraktor.github.com/rubikon - A simple to use, yet powerful Ruby framework for building console-based applications.
-*  "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
+* "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
+* "SPARQL::Client":http://sparql.rubyforge.org/client/ - SPARQL client for Ruby.
 * "sphinx":http://github.com/kpumuk/sphinx - An easy interface to Sphinx standalone full-text search engine.
 * "Spidr":http://spidr.rubyforge.org - A versatile Ruby web spidering library that can spider a site, multiple domains, certain links or infinitely.
 * "Spira":http://spira.rubyforge.org - A linked data ORM for RDF.rb
