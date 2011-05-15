@@ -1,5 +1,3 @@
-# @title Architecture Overview
-
 # Architecture Overview
 
 YARD is separated in three major components, each of which allows YARD to be

@@ -1,5 +1,3 @@
-# @title Getting Started Guide
-
 # Getting Started with YARD
 
 There are a few ways which YARD can be of use to you or your project. This 

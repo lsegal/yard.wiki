@@ -1,5 +1,3 @@
-# @title CodeObjects Architecture
-
 # CodeObjects Architecture
 
 Code objects are Ruby objects that describe the code being documented. For instance,

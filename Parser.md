@@ -1,5 +1,3 @@
-# @title Parser Architecture
-
 # Parser Architecture
 
 The parser component of YARD is the first component in the data processing pipeline

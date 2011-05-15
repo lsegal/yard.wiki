@@ -1,4 +1,4 @@
-h3. Add your project to the list if you're using YARD.
+h1. Add your project to the list if you're using YARD.
 
 This is a _free plug zone_ (not to be confused with a plug free zone). Just make sure to order the list alphabetically (or some other fair manner); this is not a competition of who's got the best project. 
 

@@ -1,5 +1,3 @@
-# @title Templates Architecture
-
 # Templates Architecture
 
 Templates are the main component in the output rendering process of YARD,

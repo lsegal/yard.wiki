@@ -1,5 +1,3 @@
-# @title Handlers Architecture
-
 # Handlers Architecture
 
 Handlers allow the processing of parsed source code. Handling is done after

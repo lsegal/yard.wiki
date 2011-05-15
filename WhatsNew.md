@@ -1,5 +1,3 @@
-# @title What's New?
-
 # What's New in 0.7.x?
 
 1. **Macro support and detection of DSL methods** (0.7.0)

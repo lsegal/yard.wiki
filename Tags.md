@@ -1,5 +1,3 @@
-# @title Tags Overview
-
 # Tags Overview
 
 Tags represent the metadata that can be added to documentation through the `@tag`
