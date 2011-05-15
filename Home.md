@@ -17,12 +17,3 @@ Other Resources:
 * [YARD Documentation](http://yardoc.org/docs/yard/frames)
 * [YARD Mailing List](http://groups.google.com/group/yardoc)
 * [Rubydoc.info Github and Gem Documentation](http://rubydoc.info)
-
-
-* [[Assumptions]] - overview of @yardoc@ assumptions
-
-* [[Cache File Overview]] - overview of @.yardoc@ contents
-
-* [[File Tree Overview]] - overview of the YARD file tree
-
-* [Who's Using YARD?](wiki/Who's-Using-YARD%3F) - a list of projects and organizations making use of YARD
