@@ -18,6 +18,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Haml":http://haml-lang.com/ - HTML Abstraction Markup Language
 * "htty":http://htty.github.com - the HTTP TTY, a console application for interacting with web servers
 * "I2P.rb":http://cypherpunk.rubyforge.org/i2p/ -  A Ruby library for interacting with the I2P anonymity network.
+* "landslider":https://github.com/j4y/landslider - A Ruby library for interacting with Landslide's SOAP-based API
 * "lightning":http://tagaholic.me/lightning - Commandline framework that allows any command to refer to any filesystem path by its basename
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "MongoDB":http://github.com/mongodb/mongo-ruby-driver - Mongo's Ruby driver
