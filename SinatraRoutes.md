@@ -58,4 +58,8 @@ first `get` call. We end up with nothing more than:
       end
     end
     
+The final result yields:
+
+![Sinatra Routes Documented](images/sinatra-routes.png)
+
 This same technique can be used to attach a macro to `post` calls as well.
