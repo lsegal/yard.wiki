@@ -20,7 +20,7 @@ simply define your `get` methods using the `@method` tag:
       end
 
       # @method get_all
-      # @overload get "/javascripts/*.js"
+      # @overload get "/*"
       # Gets the index page
       get "/*" do |uri_path|
       end
