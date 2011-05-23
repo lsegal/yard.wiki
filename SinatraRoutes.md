@@ -19,10 +19,10 @@ simply define your `get` methods using the `@method` tag:
       get "/stylesheets/*.css" do |uri_path|
       end
 
-      # @method get_all
-      # @overload get "/javascripts/*.js"
-      # Gets the index page
-      get "/*" do |uri_path|
+      # @method get_images
+      # @overload get "/images/*"
+      # Gets all images
+      get "/images/*" do |uri_path|
       end
     end
     
@@ -52,9 +52,9 @@ first `get` call. We end up with nothing more than:
       get "/stylesheets/*.css" do |uri_path|
       end
 
-      # @method get_all
-      # Gets the index page
-      get "/*" do |uri_path|
+      # @method get_images
+      # Gets all images
+      get "/images/*" do |uri_path|
       end
     end
     
