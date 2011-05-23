@@ -47,4 +47,5 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Trinity":http://trinity.datagraph.org/ - A minimalistic web framework for publishing Linked Data.
 * "Trith":http://trith.rubyforge.org/ - An experimental concatenative programming language.
 * "vanity":http://vanity.labnotes.org - Experiment Driven Development for Rails
+* "Whois":http://www.ruby-whois.org/ - An intelligent — pure Ruby — WHOIS client and parser.
 * "YARD":http://github.com/lsegal/yard :-)
