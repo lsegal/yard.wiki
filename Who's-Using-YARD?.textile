@@ -32,6 +32,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "PHP.rb":http://php.rubyforge.org/ - A Ruby-to-PHP code generator.
 * "Puppet":http://www.puppetlabs.com/ - The leading open source tool for data center automation. 
 * "Project Sprouts":http://projectsprouts.org/ - Taking some of the suck out of Flash development.
+* "R18n":https://github.com/ai/r18n - I18n tool to translate your Ruby application.
 * "Rack::Throttle":http://datagraph.rubyforge.org/rack-throttle/ - Rack middleware for rate-limiting incoming HTTP requests.
 * "RDF.rb":http://rdf.rubyforge.org/ - A pure-Ruby library for working with Resource Description Framework (RDF) data.
 * "RDFcache":http://rdfcache.rubyforge.org/ - A content-addressable storage system for RDF data.
