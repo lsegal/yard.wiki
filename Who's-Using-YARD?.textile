@@ -9,6 +9,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "AMQP Ruby gem":http://github.com/ruby-amqp/amqp — Widely used, feature-rich asynchronous AMQP 0.9.1 client with batteries included.
 * "Barney":http://github.com/robgleeson/barney - Share data between processes easily and naturally. 
 * "Blather":http://blather.squishtech.com/ - XMPP/Jabber Library and DSL for Ruby written on EventMachine and Nokogiri.
+* "Cinch":https://github.com/cinchrb/cinch - Threaded IRC library for Ruby
 * "CRM114.rb":http://crm114.rubyforge.org/ - Ruby interface to the CRM114 Controllable Regex Mutilator.
 * "DataMapper":http://datamapper.org - An Object/Relational Mapper for Ruby
 * "Defender":http://github.com/dvyjones/defender - A Ruby wrapper for the Defensio spam filtering service
