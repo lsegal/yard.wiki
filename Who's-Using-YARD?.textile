@@ -7,6 +7,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Amazon Web Services":http://docs.amazonwebservices.com/AWSRubySDK/latest/frames.html - Ruby SDK for interacting with AWS infrastructure services (S3, EC2, SimpleDB...)
 * "Amp":http://amp.carboni.ca/ - Ambitious Ruby-based VCS crazy abstraction thing. Mercurial in Ruby.
 * "AMQP Ruby gem":http://github.com/ruby-amqp/amqp — Widely used, feature-rich asynchronous AMQP 0.9.1 client with batteries included.
+* "AXElements":http://github.com/Marketcircle/AXElements — UI Automation for Mac OS X using MacRuby
 * "Barney":http://github.com/robgleeson/barney - Share data between processes easily and naturally. 
 * "Blather":http://blather.squishtech.com/ - XMPP/Jabber Library and DSL for Ruby written on EventMachine and Nokogiri.
 * "Cinch":https://github.com/cinchrb/cinch - Threaded IRC library for Ruby
