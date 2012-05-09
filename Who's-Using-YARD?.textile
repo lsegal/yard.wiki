@@ -51,6 +51,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "Tor.rb":http://cypherpunk.rubyforge.org/tor/ -  A Ruby library for interacting with the Tor anonymity network.
 * "Trinity":http://trinity.datagraph.org/ - A minimalistic web framework for publishing Linked Data.
 * "Trith":http://trith.rubyforge.org/ - An experimental concatenative programming language.
+* "Twitter":https://github.com/jnunemaker/twitter - A Ruby wrapper for the Twitter API.
 * "vanity":http://vanity.labnotes.org - Experiment Driven Development for Rails
 * "Whois":http://www.ruby-whois.org/ - An intelligent — pure Ruby — WHOIS client and parser.
 * "YARD":http://github.com/lsegal/yard :-)
