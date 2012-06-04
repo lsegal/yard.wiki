@@ -38,6 +38,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "RDF.rb":http://rdf.rubyforge.org/ - A pure-Ruby library for working with Resource Description Framework (RDF) data.
 * "rdoc.info":http://rdoc.info - Generates and hosts online Ruby library documentation
 * "Ronin":http://ronin-ruby.github.com - A Ruby platform for exploit development and security research.
+* "The Ruby Language Toolkit":https://github.com/chriswailes/RLTK" - A toolkit for lexing, parsing, and code generation in Ruby.
 * "Rubytree":http://rubytree.rubyforge.org/ - A general purpose Tree data structure for Ruby.
 * "Rubikon":http://koraktor.github.com/rubikon - A simple to use, yet powerful Ruby framework for building console-based applications.
 * "Sass":http://sass-lang.com - Syntactically Awesome StyleSheets
