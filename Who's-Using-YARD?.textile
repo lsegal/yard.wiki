@@ -50,6 +50,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "stupidedi":http://github.com/kputnam/stupidedi - Ruby API for parsing and generating ASC X12 EDI transactions
 * "tadpole":http://github.com/lsegal/tadpole - A Small but Extensible Templating Engine
 * "thoughtbot":http://giantrobots.thoughtbot.com/2009/6/4/documentation-demolition-derby - a consultancy that maintains Paperclip, Shoulda, Factory Girl, and other projects on YARD
+* "to_lang":https://github.com/jimmycuadra/to_lang - A Ruby library that adds language translation methods to strings and arrays, backed by the Google Translate API.
 * "Tor.rb":http://cypherpunk.rubyforge.org/tor/ -  A Ruby library for interacting with the Tor anonymity network.
 * "Trinity":http://trinity.datagraph.org/ - A minimalistic web framework for publishing Linked Data.
 * "Trith":http://trith.rubyforge.org/ - An experimental concatenative programming language.
