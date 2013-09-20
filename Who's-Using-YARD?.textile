@@ -26,7 +26,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "lightning":http://tagaholic.me/lightning - Commandline framework that allows any command to refer to any filesystem path by its basename
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "MongoDB":http://github.com/mongodb/mongo-ruby-driver - Mongo's Ruby driver
-* "Mongoid":http://mongoid.org/ an Object-Document-Mapper (ODM) for MongoDB written in Ruby
+* "Mongoid":http://mongoid.org/ - an Object-Document-Mapper (ODM) for MongoDB written in Ruby
 * "nanoc":http://nanoc.stoneship.org/ - Static web publishing tool
 * "NASA":http://nasa.gov - Launch Control System Support Software Documentation
 * "Ohm":http://ohm.keyvalue.org/ - A Ruby mapper for Redis
