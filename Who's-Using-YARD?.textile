@@ -24,6 +24,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "I2P.rb":http://cypherpunk.rubyforge.org/i2p/ -  A Ruby library for interacting with the I2P anonymity network.
 * "landslider":https://github.com/j4y/landslider - A Ruby library for interacting with Landslide's SOAP-based API
 * "lightning":http://tagaholic.me/lightning - Commandline framework that allows any command to refer to any filesystem path by its basename
+* "Lotus":http://lotusrb.org - A complete web framework for Ruby
 * "mmmail":http://github.com/lsegal/mmmail - Minimalist Mail Library
 * "MongoDB":http://github.com/mongodb/mongo-ruby-driver - Mongo's Ruby driver
 * "Mongoid":http://mongoid.org/ - an Object-Document-Mapper (ODM) for MongoDB written in Ruby
