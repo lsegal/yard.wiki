@@ -19,6 +19,7 @@ This is a _free plug zone_ (not to be confused with a plug free zone). Just make
 * "friendly_id":http://github.com/norman - Slugging and permalink library for Active Record and others.
 * "fssnapshot":http://github.com/seydar/fssnapshot/ - Take a snapshot of a filesystem! (Like `tar`, only without shelling out)
 * "git-commit-notifier":https://github.com/git-commit-notifier/git-commit-notifier - Sends HTML email Git commit messages splitting commits that were pushed in one step. Changes are highlighted per word.
+* "gitlab":https://github.com/NARKOZ/gitlab - Ruby wrapper and CLI for GitLab REST API
 * "Haml":http://haml-lang.com/ - HTML Abstraction Markup Language
 * "htty":http://htty.github.com - the HTTP TTY, a console application for interacting with web servers
 * "I2P.rb":http://cypherpunk.rubyforge.org/i2p/ -  A Ruby library for interacting with the I2P anonymity network.
