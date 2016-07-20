@@ -1,3 +1,5 @@
+**Note: This guide is out of date! Please see the latest [Getting Started Guide Documentation](http://www.rubydoc.info/gems/yard/file/docs/GettingStarted.md) instead.**
+
 # Getting Started with YARD
 
 There are a few ways which YARD can be of use to you or your project. This 
