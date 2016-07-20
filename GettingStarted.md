@@ -1,4 +1,8 @@
+---
+
 **Note: This guide is out of date! Please see the latest [Getting Started Guide Documentation](http://www.rubydoc.info/gems/yard/file/docs/GettingStarted.md) instead.**
+
+---
 
 # Getting Started with YARD
 
